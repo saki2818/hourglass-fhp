@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Hourglass mark (maskable)">
+  <!-- Full-bleed background for maskable safe zone -->
+  <rect x="0" y="0" width="512" height="512" fill="#0f1115"/>
+  <!-- Maskable safe area is inner ~80% (center 410x410 around 256,256). Keep art inside 100-412 range. -->
+  <!-- Frame caps -->
+  <rect x="152" y="150" width="208" height="16" rx="4" fill="#d9b437"/>
+  <rect x="152" y="346" width="208" height="16" rx="4" fill="#d9b437"/>
+  <!-- Hourglass outline -->
+  <path d="M 170 166 L 342 166 L 266 244 L 342 346 L 170 346 L 246 268 Z"
+        fill="none" stroke="#d9b437" stroke-width="9" stroke-linejoin="round"/>
+  <!-- Upper chamber sand -->
+  <path d="M 186 180 L 326 180 L 262 240 L 250 240 Z" fill="#f0d060" opacity="0.9"/>
+  <!-- Waist -->
+  <circle cx="256" cy="256" r="9" fill="#f0d060"/>
+  <!-- Lower chamber sand -->
+  <path d="M 210 334 L 302 334 L 288 306 L 224 306 Z" fill="#f0d060" opacity="0.85"/>
+  <!-- Falling sand -->
+  <circle cx="256" cy="284" r="4.5" fill="#f0d060"/>
+  <circle cx="256" cy="304" r="3.5" fill="#f0d060" opacity="0.8"/>
+</svg>

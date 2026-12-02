@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hourglass — FHP Prediction Tool</title>
+    <meta
+      name="description"
+      content="Forecast annual Flight Hour Program requirements for an Army Combat Aviation Brigade — battalion composition, training events, weather, ATP minimums, cost, and exportable forecasts. Works offline."
+    />
+
+    <!-- PWA -->
+    <meta name="theme-color" content="#0f1115" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FHP" />
+    <meta name="application-name" content="Hourglass" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon-180.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="mask-icon" href="./icons/icon.svg" color="#c9a227" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Hourglass — FHP Prediction Tool" />
+    <meta property="og:description" content="CAB Flight Hour Program forecasting — installable, offline-capable." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* First-paint background so the standalone splash never flashes white */
+      html { background: #0f1115; }
+      @media (prefers-color-scheme: light) { html { background: #f2f1ed; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-B9TjaYEW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-rmlAyfoD.css">
+  <script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

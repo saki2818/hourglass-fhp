@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Hourglass mark">
+  <!-- Background -->
+  <rect x="0" y="0" width="512" height="512" fill="#0f1115"/>
+  <!-- Subtle amber ring -->
+  <circle cx="256" cy="256" r="216" fill="none" stroke="#6d5619" stroke-width="8" opacity="0.85"/>
+  <!-- Frame caps (top and bottom bars) -->
+  <rect x="128" y="104" width="256" height="18" rx="4" fill="#d9b437"/>
+  <rect x="128" y="390" width="256" height="18" rx="4" fill="#d9b437"/>
+  <!-- Hourglass outline: top triangle + bottom triangle meeting at waist (256, 256) -->
+  <path d="M 148 122 L 364 122 L 268 244 L 364 390 L 148 390 L 244 268 Z"
+        fill="none" stroke="#d9b437" stroke-width="10" stroke-linejoin="round" opacity="0.95"/>
+  <!-- Upper chamber sand (filled triangle, tapering) -->
+  <path d="M 168 138 L 344 138 L 264 240 L 248 240 Z" fill="#f0d060" opacity="0.9"/>
+  <!-- Waist pinch -->
+  <circle cx="256" cy="256" r="10" fill="#f0d060"/>
+  <!-- Lower chamber sand (small pile) -->
+  <path d="M 200 374 L 312 374 L 296 340 L 216 340 Z" fill="#f0d060" opacity="0.85"/>
+  <!-- Falling sand grains (center line) -->
+  <circle cx="256" cy="290" r="5" fill="#f0d060"/>
+  <circle cx="256" cy="320" r="4" fill="#f0d060" opacity="0.85"/>
+  <circle cx="256" cy="345" r="3.5" fill="#f0d060" opacity="0.7"/>
+</svg>
