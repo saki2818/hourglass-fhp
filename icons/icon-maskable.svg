@@ -1,20 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Hourglass mark (maskable)">
-  <!-- Full-bleed background for maskable safe zone -->
-  <rect x="0" y="0" width="512" height="512" fill="#0f1115"/>
-  <!-- Maskable safe area is inner ~80% (center 410x410 around 256,256). Keep art inside 100-412 range. -->
-  <!-- Frame caps -->
-  <rect x="152" y="150" width="208" height="16" rx="4" fill="#d9b437"/>
-  <rect x="152" y="346" width="208" height="16" rx="4" fill="#d9b437"/>
-  <!-- Hourglass outline -->
-  <path d="M 170 166 L 342 166 L 266 244 L 342 346 L 170 346 L 246 268 Z"
-        fill="none" stroke="#d9b437" stroke-width="9" stroke-linejoin="round"/>
-  <!-- Upper chamber sand -->
-  <path d="M 186 180 L 326 180 L 262 240 L 250 240 Z" fill="#f0d060" opacity="0.9"/>
-  <!-- Waist -->
-  <circle cx="256" cy="256" r="9" fill="#f0d060"/>
-  <!-- Lower chamber sand -->
-  <path d="M 210 334 L 302 334 L 288 306 L 224 306 Z" fill="#f0d060" opacity="0.85"/>
-  <!-- Falling sand -->
-  <circle cx="256" cy="284" r="4.5" fill="#f0d060"/>
-  <circle cx="256" cy="304" r="3.5" fill="#f0d060" opacity="0.8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="Hourglass mark (maskable)"><rect width="64" height="64" fill="#0b1528"/><radialGradient id="bgglow" cx="0.5" cy="0.3" r="0.75"><stop offset="0" stop-color="#1d367c" stop-opacity="0.55"/><stop offset="1" stop-color="#1d367c" stop-opacity="0"/></radialGradient><rect width="64" height="64" fill="url(#bgglow)"/><g transform="translate(10.880 10.880) scale(0.66)"><defs>
+    <linearGradient id="a-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#274690"/>
+      <stop offset="1" stop-color="#0f1c42"/>
+    </linearGradient>
+    <linearGradient id="a-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="0.5" stop-color="#f7a93a"/>
+      <stop offset="1" stop-color="#d97a0c"/>
+    </linearGradient>
+    <linearGradient id="a-sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc766"/>
+      <stop offset="1" stop-color="#f28b0d"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 2 L59 8 V42 L32 62 L5 42 V8 Z"
+        fill="url(#a-shield)" stroke="url(#a-gold)" stroke-width="3.4" stroke-linejoin="miter"/>
+  <path d="M32 6.2 L55.4 11.4 V40.8 L32 57.6 L8.6 40.8 V11.4 Z"
+        fill="none" stroke="#f7b045" stroke-width="1" stroke-linejoin="miter" opacity="0.7"/>
+  <path d="M17.5 14 H46.5 V18.6 H17.5 Z" fill="url(#a-gold)"/>
+  <path d="M17.5 44.4 H46.5 V49 H17.5 Z" fill="url(#a-gold)"/>
+  <path d="M20.8 18.6 H43.2 L34.4 31.5 L43.2 44.4 H20.8 L29.6 31.5 Z"
+        fill="#e9eef7" fill-opacity="0.10" stroke="#eef2f9" stroke-width="2.2" stroke-linejoin="miter"/>
+  <path d="M23.9 21.4 H40.1 L33.1 30.8 H30.9 Z" fill="url(#a-sand)"/>
+  <path d="M31.25 31.8 H32.75 V40.2 H31.25 Z" fill="#ffc766"/>
+  <path d="M25.4 40.6 L29.6 38.6 H34.4 L38.6 40.6 L40.4 42.8 H23.6 Z" fill="url(#a-sand)"/>
+  <path d="M23.6 21.2 L27.6 27.4" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/></g></svg>
