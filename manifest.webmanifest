@@ -3,7 +3,7 @@
   "short_name": "Hourglass",
   "description": "FHP Prediction Tool — offline-capable Flight Hour Program planning aid for Army Combat Aviation Brigades.",
   "id": "hourglass-fhp",
-  "start_url": "./index.html",
+  "start_url": "./index.html#/login",
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
